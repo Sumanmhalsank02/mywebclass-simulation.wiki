@@ -24,7 +24,9 @@ Finally, documenting for internationalization is an important step in the proces
 
 **Language support:** A list of languages supported by the product, including any right-to-left languages or complex scripts.
 Cultural considerations: Information on the cultural conventions and practices that need to be taken into account during localization, such as date and time formats, currency symbols, and social norms.
+
 **Technical considerations:** Details on how the software is designed and developed for internationalization, including information on character encoding, string manipulation, and localization frameworks.
+
 **Localization guidelines:** A set of guidelines for translators and localization teams, including information on tone and style, message formatting, and the use of placeholders.
 
 In conclusion, internationalization is a crucial consideration for organizations looking to expand their reach globally. Successful internationalization requires careful planning, design, development, testing, and documentation. By following best practices and guidelines for internationalization, organizations can ensure that their products are easily adaptable to different languages and cultures, reaching a wider audience and improving user experience.
