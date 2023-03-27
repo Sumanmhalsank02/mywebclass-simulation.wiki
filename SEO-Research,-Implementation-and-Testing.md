@@ -40,3 +40,6 @@ Here is a detailed guideline on how to use Playwright to test SEO:
 10. Close the browser: Use the following code to close the browser instance: await browser.close();.
 
 By running these tests, you can identify any issues with the website's title tag, meta description tag, header tags, and images, which can affect its SEO performance. You can also use Playwright to test other aspects of SEO, such as page load speed and mobile responsiveness. By regularly testing and optimizing your website's SEO, you can improve its ranking and visibility on search engine results pages.
+
+## Github Link:
+[Link for playwright test for SEO](https://github.com/Sumanmhalsank02/mywebclass-simulation/blob/master/tests/mywebclass_seo.spec.js)
