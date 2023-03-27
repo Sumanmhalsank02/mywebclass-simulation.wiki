@@ -1,4 +1,5 @@
-General Data Protection Regulation (GDPR) is a data protection law that was introduced in the European Union (EU) in May 2018. GDPR provides a framework for the collection, processing, and protection of the personal data of EU citizens and residents. The regulation applies to all organizations, regardless of their location, that collects or process the personal data of EU citizens or residents.
+## General Data Protection Regulation (GDPR) 
+is a data protection law that was introduced in the European Union (EU) in May 2018. GDPR provides a framework for the collection, processing, and protection of the personal data of EU citizens and residents. The regulation applies to all organizations, regardless of their location, that collects or process the personal data of EU citizens or residents.
 
 If you have a website that collects or processes the personal data of EU citizens or residents, you need to comply with GDPR. Here are some guidelines on how to implement GDPR for a website:
 
