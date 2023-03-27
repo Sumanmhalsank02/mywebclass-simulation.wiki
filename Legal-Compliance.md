@@ -51,29 +51,3 @@ const { chromium } = require('playwright');
 Overall, this Playwright test checks for compliance with GDPR by verifying the presence of a cookie banner, ensuring that the user has opted in to data collection, and verifying that a data deletion request successfully deletes user data. By testing for compliance with GDPR, this Playwright test helps ensure that the website is following relevant data privacy regulations.
 
 
-const { chromium } = require('playwright');
-
-(async () => {
-  const browser = await chromium.launch();
-  const page = await browser.newPage();
-
-  await page.goto('https://example.com');
-
-  // Test for GDPR compliance
-  const hasCookieBanner = await page.$('#cookie-banner');
-  expect(hasCookieBanner).not.toBeNull();
-
-  // Test for GDPR opt-in
-  await page.click('#cookie-banner .accept-cookies');
-  const isOptedIn = await page.$eval('#cookie-banner .accept-cookies', el => el.textContent === 'Opted In');
-  expect(isOptedIn).toBe(true);
-
-  // Test for GDPR data deletion request
-  await page.click('#my-account');
-  await page.click('#delete-data');
-  const isDeleted = await page.$eval('#delete-data-confirm', el => el.textContent === 'Data Deleted');
-  expect(isDeleted).toBe(true);
-
-  await browser.close();
-})();
-
