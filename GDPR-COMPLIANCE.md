@@ -48,4 +48,5 @@ By running this test, you can check if the website's privacy policy includes GDP
 
 ## Github Link
 
-https://github.com/Sumanmhalsank02/mywebclass-simulation/blob/master/tests/mywebclass_gdpr.sepc.js
+[Link to Playwright Test for GDPR](https://github.com/Sumanmhalsank02/mywebclass-simulation/blob/master/tests/mywebclass_gdpr.sepc.js)
+
