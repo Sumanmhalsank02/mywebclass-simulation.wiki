@@ -1,10 +1,10 @@
-1. Creating a User-Friendly Experience Across Devices: Responsive Design in Web Development
+**1. Creating a User-Friendly Experience Across Devices: Responsive Design in Web Development**
 
 Responsive design is an essential aspect of modern web development. It refers to the process of designing a website in a way that it can adapt and display correctly on various devices, including desktop computers, laptops, tablets, and smartphones. In responsive design, the layout, content, and functionality of the website are optimized to provide a seamless user experience across all devices.
 
 To achieve responsive design, web developers use various techniques and tools, including flexible grids, responsive images and media, and CSS media queries. They also test web applications on different devices and browsers to ensure that the layout and functionality are optimized for each platform.
 
-User Stories:
+**User Stories:**
 
 As a mobile user, I want the website to load quickly on my device so that I can access the information I need without having to wait.
 
