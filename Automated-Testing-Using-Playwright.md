@@ -1,4 +1,4 @@
-# Writing Automated Tests using Playwright
+## Writing Automated Tests using Playwright
 This guide provides a step-by-step tutorial for writing automated tests using Playwright.
 
 ## Installation
